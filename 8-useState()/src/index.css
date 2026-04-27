@@ -1,0 +1,32 @@
+.myDiv{
+  text-align: center;
+
+}
+
+.myButton{
+  background-color: hsl(289, 67%, 17%);
+  color: rgb(230, 220, 234);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border-spacing: 0.5em;
+  margin: 0px 5px;
+  border: 5px solid;
+  border-color: hsl(271, 92%, 31%);
+  border-radius: 0.5rem;
+  padding: 10px;
+
+}
+
+.myButton:hover{
+  cursor: pointer;
+  color: blueviolet;
+}
+
+h1{
+  color: hsl(270, 66%, 66%);
+  font-weight: bolder;
+  font-style: italic;
+  font-size: 40px;
+
+}
+
+

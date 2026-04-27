@@ -1,0 +1,73 @@
+body{
+  background-color: hsl(60, 56%, 91%,0.9);
+}
+
+h1{
+  color: hsla(129, 86%, 31%, 0.767);
+  font-size: 3rem;
+  text-align: center;
+
+}
+.list{
+  color: hsla(130, 35%, 10%, 0.767);
+  font-size: 3rem;
+
+}
+
+.myDiv{
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+ol{
+  padding: 0;
+}
+
+span{
+  flex: 1;
+}
+.myInput{
+  padding: 10px;
+  border-style: dashed dashed;
+  border-width: 2px;
+  border-color: hsla(130, 35%, 10%, 0.767);
+  border-right: 0px;
+}
+
+.addButton{
+  width: 40px;
+  height: 40px;
+  border-left: 0px;
+  background-color: hsla(129, 86%, 31%, 0.767);
+  border-style: dashed dashed;
+  border-width: 2px;
+  border-color: hsla(130, 35%, 10%,0.767);
+}
+.addButton:hover{
+  cursor: pointer;
+}
+
+.task{
+  color:hsla(0, 61%, 23%, 0.896);
+  
+}
+.editButton{
+  margin-left: 7px;
+  background-color: hsl(185, 60%, 38%, 0.5);
+  border-radius: 10px;
+  border-color: hsla(0, 4%, 41%, 0.9);
+}
+.editButton:hover{
+  cursor: pointer;
+  color: rgb(85, 125, 62);
+}
+li{
+  border-color: hsl(0, 6%, 50%,0.8);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 30px;
+  margin-top: 5px;
+  background-color: hsla(123, 82%, 63%, 0.203);
+
+
+}
